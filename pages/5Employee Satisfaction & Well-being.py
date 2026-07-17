@@ -34,7 +34,7 @@ page = st.segmented_control(
     width="stretch"
 )
 
-df = pd.read_csv("palo Alto Networks.csv")
+df = pd.read_csv("Palo Alto Networks.csv")
 
 if page == "Overall employee satisfaction & Job Involvement":
     st.subheader("Overall employee satisfaction")
