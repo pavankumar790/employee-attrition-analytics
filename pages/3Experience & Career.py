@@ -29,7 +29,8 @@ page = st.segmented_control(
         "Experience and Jobrole",
     ],
     default="Experience",
-    width="stretch"
+    width="stretch",
+    label_visibility="collapsed"
 )
 
 
@@ -310,6 +311,24 @@ if page == "Experience":
         st.pyplot(fig)
 
 elif page == "Experience and Jobrole":
+
+    with st.expander("📖 About this Analysis"):
+
+        st.markdown("""
+            ### Purpose
+            - Analyze attrition across different experience levels and job roles.
+            - Identify both employees who left and employees who remain.
+            - Support workforce planning by evaluating the availability of experienced employees.
+            - Assist HR teams in resource allocation, succession planning, and hiring decisions.
+
+            ### What this page provides
+            - Experience-based analysis using **Years at Company** and **Years in Current Role**.
+            - Interactive filters for **Experience Range** and **Job Role**.
+            - Displays **Total Employees**, **Employees Left**, **Employees Remaining**, and **Attrition Rate**.
+            - Helps identify roles where experienced talent is limited.
+            - Supports planning for future projects by understanding the current workforce strength, not just employee attrition.
+            """)
+
     df = pd.read_csv("Palo Alto Networks.csv")
     # Experience Measure
     exp_col = st.segmented_control(

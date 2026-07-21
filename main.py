@@ -5,7 +5,7 @@ import pandas as pd
 load_css()
 
 st.set_page_config(
-    page_title="page title goes here",
+    page_title="Employee Attrition Dashboard",
     #page_icon="assets/icon.png", 
     layout="wide",
     initial_sidebar_state="collapsed")
